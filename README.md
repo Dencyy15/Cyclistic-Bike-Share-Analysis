@@ -8,7 +8,7 @@ In this project, I analysed Cyclistic bike-share data to understand how annual m
 
 ## Dashboard Preview
 
-![Cyclistic Dashboard](Dashboard/dashboard.png)
+![Cyclistic Dashboard](Dashboard/dashboard.png.png)
 
 ## Business Task
 
